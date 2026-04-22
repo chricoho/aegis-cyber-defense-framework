@@ -11,6 +11,11 @@ Concentrated control of this capability in private hands is structurally unstabl
 The deterrence logic of the nuclear era applies here, but the answer is distributed defense, not distributed offense
 The governance problem has to be solved before the engineering problem, because no one commits resources to infrastructure they don't trust
 
+
+Document
+📄 AEGIS-White-Paper.pdf
+Working Paper — Draft for Discussion, April 2026
+
 Contents
 The paper covers:
 
