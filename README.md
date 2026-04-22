@@ -1,6 +1,6 @@
-AEGIS
-Autonomous Endpoint Guardian and Intelligence System
-A Framework for Collective, Distributed, and Accountable Cyber Defense
+# AEGIS
+## Autonomous Endpoint Guardian and Intelligence System
+*A Framework for Collective, Distributed, and Accountable Cyber Defense*
 
 In April 2026, Anthropic announced Claude Mythos — a general-purpose AI model it deemed too dangerous for public release. During internal testing, Mythos autonomously identified zero-day vulnerabilities in every major operating system and browser, including a 27-year-old bug in OpenBSD. It constructed working exploits without human guidance. Anthropic did not train it specifically for these capabilities. They emerged as a byproduct of general improvements in reasoning and code.
 Anthropic responded by launching Project Glasswing — granting access to Microsoft, Google, Apple, Amazon Web Services, JPMorgan Chase, and Nvidia. The selection criteria were Anthropic's. The affected population had no mechanism to contest them.
@@ -12,11 +12,11 @@ The deterrence logic of the nuclear era applies here, but the answer is distribu
 The governance problem has to be solved before the engineering problem, because no one commits resources to infrastructure they don't trust
 
 
-Document
+## Document
 📄 AEGIS-White-Paper.pdf
 Working Paper — Draft for Discussion, April 2026
 
-Contents
+## Contents
 The paper covers:
 
 The Problem — Why the rate-limiting assumption broke, what Project Glasswing reveals about the governance gap, and why conventional responses fall short
@@ -28,10 +28,10 @@ Path to Realization — A three-phase roadmap that resolves the sequencing probl
 Objections — Responses to the four most serious counterarguments
 
 
-Status
+## Status
 This is a working paper, not a finished proposal. It is a guide for institutional commitment and proof-of-concept development — offered as a point of departure, not a conclusion.
 The people with the expertise and access to build what it describes are the intended audience.
 
-Engagement
+## Engagement
 Issues and forks are open. If you want to extend the governance framework, propose technical modifications, or identify errors in the argument, this repository is the place to do it.
 For direct correspondence, open an issue.
